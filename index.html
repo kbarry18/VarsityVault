@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Varsity Vault | Turnkey Digital Hall of Fame & Athletic Legacy Platforms</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            vaultNavy: '#0B172E',
+            vaultSlate: '#132444',
+            vaultIce: '#99BADD',
+            vaultGold: '#D4AF37',
+            vaultLight: '#F4F7FB',
+          },
+          fontFamily: {
+            display: ['Cinzel', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #0B172E;
+      color: #FFFFFF;
+    }
+    .hero-glow {
+      box-shadow: 0 0 60px rgba(153, 186, 221, 0.18);
+    }
+    .card-lift {
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card-lift:hover {
+      transform: translateY(-4px);
+      border-color: #99BADD;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.4);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-vaultIce selection:text-vaultNavy">
+
+  <!-- STICKY HEADER -->
+  <header class="sticky top-0 z-40 w-full bg-vaultNavy/95 backdrop-blur-md border-b border-vaultIce/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brand Logo -->
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-xl bg-vaultSlate border-2 border-vaultIce flex items-center justify-center shadow-md group-hover:border-vaultGold transition">
+          <svg class="w-6 h-6" viewBox="0 0 40 40" fill="none">
+            <path d="M20 3L35 9V20C35 29 28.5 34.5 20 37.5C11.5 34.5 5 29 5 20V9L20 3Z" fill="#0B172E" stroke="#99BADD" stroke-width="2.5"/>
+            <path d="M13 13L20 28L27 13" stroke="#D4AF37" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="block font-display font-extrabold text-white text-base sm:text-lg tracking-wider uppercase leading-none">
+            Varsity Vault
+          </span>
+          <span class="block text-vaultIce text-[10px] font-bold tracking-widest uppercase mt-1">
+            Athletic Legacy Platforms
+          </span>
+        </div>
+      </a>
+
+      <!-- Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 text-xs font-bold tracking-wider uppercase text-white/85">
+        <a href="#why-managed" class="hover:text-vaultIce transition">Why Managed</a>
+        <a href="#demo" class="hover:text-vaultIce transition">Live Flagship</a>
+        <a href="#platform" class="hover:text-vaultIce transition">Platform Suite</a>
+        <a href="#pricing" class="hover:text-vaultIce transition">Pricing</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <div class="flex items-center gap-3">
+        <a href="#request-preview" class="bg-vaultIce hover:bg-white text-vaultNavy font-extrabold text-xs tracking-wider uppercase px-5 py-2.5 rounded-full transition shadow-md">
+          Request Free School Preview
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="top" class="relative overflow-hidden border-b border-vaultIce/20 py-16 sm:py-24 bg-gradient-to-br from-vaultNavy via-vaultSlate to-vaultNavy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- Left Column -->
+      <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-vaultIce/15 border border-vaultIce/40 text-vaultIce text-xs font-bold tracking-widest uppercase">
+          <span>Zero Hardware</span>
+          <span>•</span>
+          <span>100% Managed Back End</span>
+        </div>
+
+        <h1 class="font-display font-extrabold text-3xl sm:text-5xl xl:text-6xl text-white leading-tight uppercase tracking-wide">
+          Your School’s Athletic Legacy. <span class="text-vaultIce">Built &amp; Managed For You.</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-white/85 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+          We build custom, mobile-first Digital Halls of Fame for high schools, booster clubs, and alumni associations—and we handle all annual updates so Athletic Directors never have to touch a line of code.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+          <a href="#request-preview" class="bg-vaultIce hover:bg-white text-vaultNavy font-extrabold text-xs sm:text-sm tracking-wider uppercase px-7 py-4 rounded-full transition shadow-lg">
+            Get a Custom Preview for Your School
+          </a>
+          <a href="#demo" class="bg-transparent hover:bg-vaultIce/15 text-white border-2 border-vaultIce font-bold text-xs sm:text-sm tracking-wider uppercase px-7 py-3.5 rounded-full transition">
+            Explore Live Demo
+          </a>
+        </div>
+
+        <!-- Quick Value Proof Bar -->
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-vaultIce/20 max-w-xl mx-auto lg:mx-0">
+          <div>
+            <div class="font-display font-extrabold text-xl sm:text-2xl text-vaultGold">90% Less</div>
+            <div class="text-xs text-white/75 mt-0.5">Than $10k+ lobby kiosks</div>
+          </div>
+          <div>
+            <div class="font-display font-extrabold text-xl sm:text-2xl text-white">2 Weeks</div>
+            <div class="text-xs text-white/75 mt-0.5">From intake to live launch</div>
+          </div>
+          <div>
+            <div class="font-display font-extrabold text-xl sm:text-2xl text-vaultIce">Zero IT</div>
+            <div class="text-xs text-white/75 mt-0.5">Annual updates done for you</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Visual Browser Mockup Card -->
+      <div class="lg:col-span-5">
+        <div class="bg-vaultSlate border-2 border-vaultIce/50 rounded-3xl p-5 sm:p-6 hero-glow space-y-4">
+          <div class="flex items-center justify-between border-b border-vaultIce/20 pb-3">
+            <div class="flex items-center gap-2">
+              <span class="w-3 h-3 rounded-full bg-red-400/80"></span>
+              <span class="w-3 h-3 rounded-full bg-yellow-400/80"></span>
+              <span class="w-3 h-3 rounded-full bg-green-400/80"></span>
+            </div>
+            <span class="text-[11px] font-mono text-vaultIce bg-vaultNavy px-3 py-1 rounded-full border border-vaultIce/30">
+              your-school-hof.com
+            </span>
+          </div>
+
+          <div class="bg-vaultNavy rounded-2xl p-5 border border-vaultIce/30 space-y-4">
+            <div class="flex items-center justify-between">
+              <div>
+                <span class="text-[10px] font-extrabold uppercase tracking-widest text-vaultGold">Flagship Deployment</span>
+                <h3 class="font-display font-bold text-lg text-white uppercase mt-0.5">La Plata High School</h3>
+                <p class="text-xs text-vaultIce">Inaugural Class of 2026 • Interactive Trophy Case</p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-green-500/20 border border-green-400/40 text-green-300 text-[10px] font-bold uppercase">
+                Live Site
+              </span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="bg-vaultSlate/90 p-3 rounded-xl border border-vaultIce/20">
+                <div class="font-bold text-white">Filter by Era &amp; Sport</div>
+                <div class="text-white/70 mt-1">Historic vs. Modern, Athletes, Coaches &amp; Teams</div>
+              </div>
+              <div class="bg-vaultSlate/90 p-3 rounded-xl border border-vaultIce/20">
+                <div class="font-bold text-white">Direct Plaque Links</div>
+                <div class="text-white/70 mt-1">One-click share URLs for alumni social media</div>
+              </div>
+              <div class="bg-vaultSlate/90 p-3 rounded-xl border border-vaultIce/20">
+                <div class="font-bold text-white">Public Nominations</div>
+                <div class="text-white/70 mt-1">Built-in submission intake &amp; eligibility rules</div>
+              </div>
+              <div class="bg-vaultSlate/90 p-3 rounded-xl border border-vaultIce/20">
+                <div class="font-bold text-white">QR Lobby Ready</div>
+                <div class="text-white/70 mt-1">Scan in the gym lobby—no $10k screen needed</div>
+              </div>
+            </div>
+
+            <a href="#demo" class="block w-full text-center bg-vaultIce hover:bg-white text-vaultNavy font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl transition">
+              Inspect Live La Plata Case Study →
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- THE PROBLEM & MANAGED ADVANTAGE -->
+  <section id="why-managed" class="py-20 max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
+    <div class="text-center max-w-3xl mx-auto space-y-3">
+      <span class="text-xs font-bold tracking-widest uppercase text-vaultIce">Built for Busy Athletic Departments</span>
+      <h2 class="font-display font-bold text-2xl sm:text-4xl text-white uppercase tracking-wide">
+        Why Schools Choose a Managed Service Over DIY Software
+      </h2>
+      <p class="text-sm sm:text-base text-white/80">
+        Most Hall of Fame projects stall after year one because Athletic Directors are stretched thin and booster club volunteers rotate every few years. Varsity Vault solves the maintenance bottleneck permanently.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="card-lift bg-vaultSlate border border-vaultIce/30 rounded-2xl p-6 space-y-3">
+        <div class="w-10 h-10 rounded-xl bg-vaultNavy border border-vaultIce/40 flex items-center justify-center text-vaultGold font-display font-extrabold">
+          01
+        </div>
+        <h3 class="font-display font-bold text-lg text-white uppercase">No Logins or Training</h3>
+        <p class="text-sm text-white/80 leading-relaxed">
+          You never have to remember another password or learn a clunky content management dashboard. Once a year, simply email us your new inductee bios and photos—we format, optimize, and publish everything.
+        </p>
+      </div>
+
+      <div class="card-lift bg-vaultSlate border border-vaultIce/30 rounded-2xl p-6 space-y-3">
+        <div class="w-10 h-10 rounded-xl bg-vaultNavy border border-vaultIce/40 flex items-center justify-center text-vaultGold font-display font-extrabold">
+          02
+        </div>
+        <h3 class="font-display font-bold text-lg text-white uppercase">Zero Hardware Overhead</h3>
+        <p class="text-sm text-white/80 leading-relaxed">
+          Skip $10,000+ proprietary lobby touchscreens that break or go outdated. Every visitor carries a high-resolution screen in their pocket—we provide print-ready QR plaques for your gym lobby and trophy cases.
+        </p>
+      </div>
+
+      <div class="card-lift bg-vaultSlate border border-vaultIce/30 rounded-2xl p-6 space-y-3">
+        <div class="w-10 h-10 rounded-xl bg-vaultNavy border border-vaultIce/40 flex items-center justify-center text-vaultGold font-display font-extrabold">
+          03
+        </div>
+        <h3 class="font-display font-bold text-lg text-white uppercase">Governance Built In</h3>
+        <p class="text-sm text-white/80 leading-relaxed">
+          Launching from scratch? Our architecture includes public nomination forms, eligibility window breakdowns, executive committee profiles, and official by-laws modals out of the box.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE FLAGSHIP DEMO SHOWCASE -->
+  <section id="demo" class="py-20 bg-vaultSlate border-y border-vaultIce/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-6 space-y-5">
+        <span class="text-xs font-bold tracking-widest uppercase text-vaultGold">Live Proof of Concept</span>
+        <h2 class="font-display font-bold text-2xl sm:text-4xl text-white uppercase tracking-wide">
+          See It In Action: La Plata High School
+        </h2>
+        <p class="text-sm sm:text-base text-white/85 leading-relaxed">
+          Built to honor decades of Warrior athletics across both the Historic Era (Pre-1979) and Modern Era (Post-1979), the La Plata High School Athletic Hall of Fame showcases how clean, fast, and engaging your school's legacy can look.
+        </p>
+        <ul class="space-y-2.5 text-sm text-white/90">
+          <li class="flex items-center gap-2.5"><span class="text-vaultIce font-bold">✓</span> Instant search across names, sports, and graduation years</li>
+          <li class="flex items-center gap-2.5"><span class="text-vaultIce font-bold">✓</span> Full-screen digital plaques with verified career honors</li>
+          <li class="flex items-center gap-2.5"><span class="text-vaultIce font-bold">✓</span> Shareable direct URLs for each individual inductee</li>
+          <li class="flex items-center gap-2.5"><span class="text-vaultIce font-bold">✓</span> Scalable class selector ready for decades of future inductions</li>
+        </ul>
+        <div class="pt-2 flex flex-wrap gap-4">
+          <!-- Replace # with your live hosted La Plata URL -->
+          <a href="https://YOUR-LIVE-LPHS-URL.com" target="_blank" rel="noopener noreferrer" class="bg-vaultIce hover:bg-white text-vaultNavy font-extrabold text-xs uppercase tracking-wider px-6 py-3.5 rounded-full transition shadow-md">
+            Launch Live La Plata Site ↗
+          </a>
+          <a href="#request-preview" class="border border-vaultIce text-white hover:bg-vaultIce/15 font-bold text-xs uppercase tracking-wider px-6 py-3.5 rounded-full transition">
+            Mock Up Your School Colors
+          </a>
+        </div>
+      </div>
+
+      <!-- How Launch Works 3-Step Card -->
+      <div class="lg:col-span-6 bg-vaultNavy border border-vaultIce/40 rounded-3xl p-6 sm:p-8 space-y-6">
+        <h3 class="font-display font-bold text-xl text-white uppercase border-b border-vaultIce/20 pb-4">
+          From Intake to Launch in 3 Simple Steps
+        </h3>
+        <div class="space-y-5">
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-vaultIce text-vaultNavy font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">1</div>
+            <div>
+              <h4 class="font-bold text-white text-sm">Send Us Your Brand &amp; Roster</h4>
+              <p class="text-xs text-white/75 mt-1 leading-relaxed">Complete a 10-minute intake form with your school colors, crest/mascot, by-laws, and initial inductee bios/photos.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-vaultIce text-vaultNavy font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">2</div>
+            <div>
+              <h4 class="font-bold text-white text-sm">We Build &amp; Configure Your Vault</h4>
+              <p class="text-xs text-white/75 mt-1 leading-relaxed">Within 14 days, we deliver your custom-branded interactive site, domain setup, nomination routing, and lobby QR plaque graphic.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-8 h-8 rounded-full bg-vaultGold text-vaultNavy font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">3</div>
+            <div>
+              <h4 class="font-bold text-white text-sm">Annual Hands-Free Updates</h4>
+              <p class="text-xs text-white/75 mt-1 leading-relaxed">Each induction cycle, email us your new class details—we update the live site before your Homecoming or banquet ceremony.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPANDABLE PLATFORM SUITE -->
+  <section id="platform" class="py-20 max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
+    <div class="text-center max-w-3xl mx-auto space-y-3">
+      <span class="text-xs font-bold tracking-widest uppercase text-vaultIce">One Unified Ecosystem</span>
+      <h2 class="font-display font-bold text-2xl sm:text-4xl text-white uppercase tracking-wide">
+        Start With Your Hall of Fame. Expand Anytime.
+      </h2>
+      <p class="text-sm sm:text-base text-white/80">
+        Varsity Vault is designed as a modular athletic legacy platform—giving your school room to grow without switching vendors.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Flagship -->
+      <div class="bg-vaultSlate border-2 border-vaultIce rounded-2xl p-6 space-y-4 relative">
+        <span class="inline-block px-3 py-1 rounded-full bg-vaultIce text-vaultNavy text-[10px] font-extrabold uppercase tracking-wider">
+          Flagship • Available Now
+        </span>
+        <h3 class="font-display font-bold text-xl text-white uppercase">Digital Hall of Fame</h3>
+        <p class="text-sm text-white/80 leading-relaxed">
+          Interactive digital plaques for student-athletes, coaches, championship teams, and contributors with era filtering, search, and public nominations.
+        </p>
+      </div>
+
+      <!-- Future Branch 1 -->
+      <div class="bg-vaultSlate/60 border border-vaultIce/25 rounded-2xl p-6 space-y-4">
+        <span class="inline-block px-3 py-1 rounded-full bg-vaultNavy border border-vaultIce/40 text-vaultIce text-[10px] font-bold uppercase tracking-wider">
+          Upcoming Module
+        </span>
+        <h3 class="font-display font-bold text-xl text-white uppercase">Digital Record Boards</h3>
+        <p class="text-sm text-white/75 leading-relaxed">
+          Replace cramped gym wall boards with searchable all-time school records across Track &amp; Field, Swimming, Weightlifting, and team sports.
+        </p>
+      </div>
+
+      <!-- Future Branch 2 -->
+      <div class="bg-vaultSlate/60 border border-vaultIce/25 rounded-2xl p-6 space-y-4">
+        <span class="inline-block px-3 py-1 rounded-full bg-vaultNavy border border-vaultIce/40 text-vaultIce text-[10px] font-bold uppercase tracking-wider">
+          Upcoming Module
+        </span>
+        <h3 class="font-display font-bold text-xl text-white uppercase">Championship Archives</h3>
+        <p class="text-sm text-white/75 leading-relaxed">
+          Preserve every State, Regional, and Conference title banner with team photos, season records, and full rosters in one permanent home.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSPARENT PRICING -->
+  <section id="pricing" class="py-20 bg-vaultSlate border-y border-vaultIce/25">
+    <div class="max-w-6xl mx-auto px-4 sm:px-8 space-y-12">
+      <div class="text-center max-w-2xl mx-auto space-y-3">
+        <span class="text-xs font-bold tracking-widest uppercase text-vaultIce">Simple, Predictable Budgeting</span>
+        <h2 class="font-display font-bold text-2xl sm:text-4xl text-white uppercase tracking-wide">
+          Transparent School &amp; Booster Pricing
+        </h2>
+        <p class="text-sm text-white/80">
+          No hidden per-user fees, no proprietary hardware leases, and annual billing aligned with school fiscal calendars.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+        <!-- Tier 1: Launch Setup -->
+        <div class="bg-vaultNavy border-2 border-vaultIce rounded-3xl p-8 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-vaultIce">Step 1 • One-Time Build</span>
+            <h3 class="font-display font-bold text-2xl text-white uppercase">Turnkey Launch &amp; Branding</h3>
+            <div class="flex items-baseline gap-2">
+              <span class="font-display font-extrabold text-4xl sm:text-5xl text-white">$950</span>
+              <span class="text-xs font-semibold text-vaultIce uppercase">One-Time Setup</span>
+            </div>
+            <p class="text-sm text-white/75">Everything required to design, populate, and launch your school's official Hall of Fame.</p>
+            <ul class="space-y-3 text-sm text-white/90 pt-2 border-t border-vaultIce/20">
+              <li class="flex items-start gap-2.5"><span class="text-vaultIce font-bold">✓</span> Custom school color theme, typography &amp; crest integration</li>
+              <li class="flex items-start gap-2.5"><span class="text-vaultIce font-bold">✓</span> Up to 25 initial inductees (photos, bios &amp; career honors)</li>
+              <li class="flex items-start gap-2.5"><span class="text-vaultIce font-bold">✓</span> Custom nomination intake form, by-laws &amp; committee section</li>
+              <li class="flex items-start gap-2.5"><span class="text-vaultIce font-bold">✓</span> Print-ready QR lobby plaque design for trophy cases</li>
+            </ul>
+          </div>
+          <a href="#request-preview" class="block text-center bg-vaultIce hover:bg-white text-vaultNavy font-extrabold text-xs uppercase tracking-wider py-3.5 rounded-full transition">
+            Start With a Free Preview
+          </a>
+        </div>
+
+        <!-- Tier 2: Annual Managed Care -->
+        <div class="bg-vaultNavy border border-vaultIce/40 rounded-3xl p-8 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-vaultGold">Step 2 • Ongoing Peace of Mind</span>
+            <h3 class="font-display font-bold text-2xl text-white uppercase">Annual Managed Hosting &amp; Updates</h3>
+            <div class="flex items-baseline gap-2">
+              <span class="font-display font-extrabold text-4xl sm:text-5xl text-white">$495</span>
+              <span class="text-xs font-semibold text-vaultIce uppercase">/ Year</span>
+            </div>
+            <p class="text-sm text-white/75">Keep your Hall of Fame fast, secure, and updated every single year without lifting a finger.</p>
+            <ul class="space-y-3 text-sm text-white/90 pt-2 border-t border-vaultIce/20">
+              <li class="flex items-start gap-2.5"><span class="text-vaultGold font-bold">✓</span> Fast cloud hosting, SSL security &amp; 99.9% uptime</li>
+              <li class="flex items-start gap-2.5"><span class="text-vaultGold font-bold">✓</span> <strong>One full annual class induction update</strong> (up to 15 inductees/yr)</li>
+              <li class="flex items-start gap-2.5"><span class="text-vaultGold font-bold">✓</span> Unlimited minor text, photo, or committee updates year-round</li>
+              <li class="flex items-start gap-2.5"><span class="text-vaultGold font-bold">✓</span> Historical archive expansion available ($250 per 25 legacy records)</li>
+            </ul>
+          </div>
+          <div class="bg-vaultSlate/90 border border-vaultIce/30 rounded-2xl p-4 text-xs text-white/85 leading-relaxed">
+            <strong class="text-vaultGold uppercase">Booster Club Tip:</strong> Most partner schools have their 501(c)(3) Athletic Booster Club or Alumni Association sponsor the $950 launch as a permanent legacy gift—bypassing district procurement delays.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEAD CAPTURE: REQUEST A FREE SPEC PREVIEW -->
+  <section id="request-preview" class="py-20 max-w-4xl mx-auto px-4 sm:px-8">
+    <div class="bg-vaultSlate border-2 border-vaultIce rounded-3xl p-6 sm:p-10 shadow-2xl space-y-6">
+      <div class="text-center space-y-2">
+        <span class="text-xs font-extrabold tracking-widest uppercase text-vaultGold">Zero-Obligation Demo</span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white uppercase">
+          See Your School in Varsity Vault
+        </h2>
+        <p class="text-sm text-white/80 max-w-xl mx-auto">
+          Tell us your school name and colors. Within 48 hours, we’ll send back a private, color-matched preview link built specifically for your athletic department or booster board.
+        </p>
+      </div>
+
+      <!-- Update action="" with your Formspree or Web3Forms endpoint -->
+      <form id="previewForm" onsubmit="handlePreviewRequest(event)" class="space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-vaultIce mb-1">Your Name &amp; Role</label>
+            <input id="leadName" required type="text" placeholder="e.g., Coach Smith, Athletic Director" class="w-full bg-vaultNavy border border-vaultIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-vaultIce" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-vaultIce mb-1">Work or Booster Email</label>
+            <input id="leadEmail" required type="email" placeholder="you@school.org" class="w-full bg-vaultNavy border border-vaultIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-vaultIce" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-vaultIce mb-1">High School Name</label>
+            <input id="leadSchool" required type="text" placeholder="e.g., Westlake High School" class="w-full bg-vaultNavy border border-vaultIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-vaultIce" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-vaultIce mb-1">Mascot</label>
+            <input id="leadMascot" required type="text" placeholder="e.g., Wolverines" class="w-full bg-vaultNavy border border-vaultIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-vaultIce" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-vaultIce mb-1">School Colors</label>
+            <input id="leadColors" required type="text" placeholder="e.g., Forest Green & Gold" class="w-full bg-vaultNavy border border-vaultIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-vaultIce" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-vaultIce mb-1">Notes (Optional)</label>
+          <textarea id="leadNotes" rows="3" placeholder="Tell us if you already have an existing Hall of Fame or are starting a new inaugural class..." class="w-full bg-vaultNavy border border-vaultIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-vaultIce"></textarea>
+        </div>
+
+        <button type="submit" class="w-full bg-vaultIce hover:bg-white text-vaultNavy font-extrabold text-xs sm:text-sm uppercase tracking-wider py-4 rounded-full transition shadow-lg cursor-pointer">
+          Send Me a Free Custom Preview →
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-vaultNavy border-t border-vaultIce/20 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/70">
+      <div class="flex items-center gap-2">
+        <span class="font-display font-bold text-white uppercase tracking-wider">Varsity Vault</span>
+        <span>•</span>
+        <span>Turnkey Athletic Legacy Platforms</span>
+      </div>
+      <div>
+        © 2026 Varsity Vault • Built in Maryland for High Schools Nationwide
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function handlePreviewRequest(e) {
+      e.preventDefault();
+      const name = document.getElementById("leadName").value;
+      const email = document.getElementById("leadEmail").value;
+      const school = document.getElementById("leadSchool").value;
+      const mascot = document.getElementById("leadMascot").value;
+      const colors = document.getElementById("leadColors").value;
+      const notes = document.getElementById("leadNotes").value;
+
+      // Replace hello@varsityvaultdigital.com with your business email or swap to a Formspree fetch() endpoint
+      const subject = encodeURIComponent(`Varsity Vault Preview Request: ${school}`);
+      const body = encodeURIComponent(
+        `CONTACT: ${name} (${email})\nSCHOOL: ${school}\nMASCOT: ${mascot}\nCOLORS: ${colors}\n\nNOTES:\n${notes}`
+      );
+      window.location.href = `mailto:hello@varsityvaultdigital.com?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
