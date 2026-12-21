@@ -532,4 +532,78 @@
           </div>
           <div>
             <label class="block text-xs font-bold uppercase tracking-wider text-vaultIce mb-1">Work or Booster Email</label>
-            <input id
+            <input id="leadEmail" required type="email" placeholder="you@school.org" class="w-full bg-vaultNavy border border-vaultIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-vaultIce" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-vaultIce mb-1">High School Name</label>
+            <input id="leadSchool" required type="text" placeholder="e.g., Westlake High School" class="w-full bg-vaultNavy border border-vaultIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-vaultIce" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-vaultIce mb-1">Mascot</label>
+            <input id="leadMascot" required type="text" placeholder="e.g., Wolverines" class="w-full bg-vaultNavy border border-vaultIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-vaultIce" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-vaultIce mb-1">School Colors</label>
+            <input id="leadColors" required type="text" placeholder="e.g., Forest Green & Gold" class="w-full bg-vaultNavy border border-vaultIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-vaultIce" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-vaultIce mb-1">Where Is Your Hall of Fame Today?</label>
+          <select id="leadStatus" class="w-full bg-vaultNavy border border-vaultIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-vaultIce">
+            <option>Starting a brand-new Hall of Fame (HOF-in-a-Box)</option>
+            <option>Have decades of past inductees to convert &amp; digitize (Legacy Conversion)</option>
+            <option>Reviving a dormant Hall of Fame</option>
+            <option>Have an active Hall of Fame with ~25 or fewer inductees (Standard Launch)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-vaultIce mb-1">Notes (Optional)</label>
+          <textarea id="leadNotes" rows="3" placeholder="Approximate number of past inductees, questions about By-Laws, Committee Books, or Booster Club funding..." class="w-full bg-vaultNavy border border-vaultIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-vaultIce"></textarea>
+        </div>
+
+        <button type="submit" class="w-full bg-vaultIce hover:bg-white text-vaultNavy font-extrabold text-xs sm:text-sm uppercase tracking-wider py-4 rounded-full transition shadow-lg cursor-pointer">
+          Send Me a Free Custom Preview →
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-vaultNavy border-t border-vaultIce/20 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/70">
+      <div class="flex items-center gap-2">
+        <span class="font-display font-bold text-white uppercase tracking-wider">Varsity Vault</span>
+        <span>•</span>
+        <span>Turnkey Athletic Legacy Platforms</span>
+      </div>
+      <div>
+        © 2026 Varsity Vault • Built in Maryland for High Schools Nationwide
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function handlePreviewRequest(e) {
+      e.preventDefault();
+      const name = document.getElementById("leadName").value;
+      const email = document.getElementById("leadEmail").value;
+      const school = document.getElementById("leadSchool").value;
+      const mascot = document.getElementById("leadMascot").value;
+      const colors = document.getElementById("leadColors").value;
+      const status = document.getElementById("leadStatus").value;
+      const notes = document.getElementById("leadNotes").value;
+
+      const subject = encodeURIComponent(`Varsity Vault Preview Request: ${school}`);
+      const body = encodeURIComponent(
+        `CONTACT: ${name} (${email})\nSCHOOL: ${school}\nMASCOT: ${mascot}\nCOLORS: ${colors}\nCURRENT STATUS: ${status}\n\nNOTES:\n${notes}`
+      );
+      window.location.href = `mailto:kdbarry@ccboe.com?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
