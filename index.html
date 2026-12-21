@@ -525,23 +525,72 @@
     </div>
   </section>
 
-  <!-- FOUNDER STORY SECTION -->
+<!-- FOUNDER STORY SECTION -->
   <section id="founder" class="py-20 max-w-6xl mx-auto px-4 sm:px-8">
     <div class="bg-vaultSlate/80 border border-vaultIce/35 rounded-3xl p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center shadow-xl">
       
-      <!-- Left: Credentials & Photo/Emblem Card -->
+      <!-- Left: Credentials & Photo Card -->
       <div class="lg:col-span-4 flex flex-col items-center text-center space-y-4">
-        <div class="w-40 h-40 rounded-2xl bg-vaultNavy border-2 border-vaultGold flex flex-col items-center justify-center overflow-hidden shadow-lg">
-          <!-- When you upload images/kevin-barry.jpg, delete the two <span> lines below and uncomment the <img> tag -->
-          <!-- <img src="images/kevin-barry.jpg" alt="Kevin Barry, Founder of Varsity Vault" class="w-full h-full object-cover object-top" /> -->
-          <span class="font-display font-extrabold text-3xl text-white tracking-wider">KB</span>
-          <span class="text-[10px] font-bold uppercase tracking-widest text-vaultGold mt-1">Founder</span>
+        <div class="w-44 h-44 rounded-2xl bg-vaultNavy border-2 border-vaultGold flex flex-col items-center justify-center overflow-hidden shadow-lg">
+          <img 
+            src="images/kbarrycoach.jpg" 
+            alt="Kevin Barry, Founder of Varsity Vault" 
+            class="w-full h-full object-cover object-top"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div style="display: none;" class="w-full h-full flex-col items-center justify-center">
+            <span class="font-display font-extrabold text-3xl text-white tracking-wider">KB</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-vaultGold mt-1">Founder</span>
+          </div>
         </div>
 
         <div>
           <h3 class="font-display font-bold text-xl text-white uppercase">Kevin Barry</h3>
           <p class="text-xs font-semibold text-vaultIce mt-0.5">Founder, Varsity Vault</p>
         </div>
+
+        <!-- Credential Pills -->
+        <div class="flex flex-wrap justify-center gap-2 pt-1">
+          <span class="px-3 py-1 rounded-full bg-vaultNavy border border-vaultIce/30 text-[11px] font-semibold text-white/90">
+            20-Year HS Soccer Coach
+          </span>
+          <span class="px-3 py-1 rounded-full bg-vaultNavy border border-vaultIce/30 text-[11px] font-semibold text-white/90">
+            HS Educator Since 2006
+          </span>
+          <span class="px-3 py-1 rounded-full bg-vaultNavy border border-vaultIce/30 text-[11px] font-semibold text-white/90">
+            B.A. History, Western Michigan
+          </span>
+          <span class="px-3 py-1 rounded-full bg-vaultNavy border border-vaultGold/40 text-[11px] font-semibold text-vaultGold">
+            Founder, LPHS Hall of Fame
+          </span>
+        </div>
+      </div>
+
+      <!-- Right: Narrative & Philosophy -->
+      <div class="lg:col-span-8 space-y-5 text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-vaultGold/15 border border-vaultGold/40 text-vaultGold text-xs font-bold tracking-widest uppercase">
+          Built From Inside High School Athletics
+        </div>
+
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white uppercase leading-snug">
+          Preserving Your School’s Unique Story Without Burdening Your Staff
+        </h2>
+
+        <p class="text-sm sm:text-base text-white/85 leading-relaxed">
+          Varsity Vault was created by <strong>Kevin Barry</strong>, a high school teacher since 2006, 20-year varsity high school soccer coach, and founder of the La Plata High School Athletic Hall of Fame. Holding a History degree from Western Michigan University, Kevin approaches school athletics with a deep respect for tradition and the conviction that every program’s unique story deserves to be preserved accurately for future generations.
+        </p>
+
+        <p class="text-sm sm:text-base text-white/85 leading-relaxed">
+          Having spent two decades on the sidelines and in the classroom, he knows firsthand how stretched Athletic Directors and booster volunteers are. Varsity Vault was built to take 100% of the technical setup, formatting, and annual updating off your plate so your school’s history lives on permanently.
+        </p>
+
+        <div class="pt-2 border-t border-vaultIce/20 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs font-bold text-vaultIce">
+          <span>“Every school has a legacy worth preserving.”</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
 
         <!-- Credential Pills -->
         <div class="flex flex-wrap justify-center gap-2 pt-1">
