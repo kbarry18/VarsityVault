@@ -1,3 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heritage Athletics | Turnkey Digital Hall of Fame &amp; Athletic Legacy Platforms</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            heritageNavy: '#0B172E',
+            heritageSlate: '#132444',
+            heritageIce: '#99BADD',
+            heritageGold: '#D4AF37',
+            heritageLight: '#F4F7FB',
+          },
+          fontFamily: {
+            display: ['Cinzel', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #0B172E;
+      color: #FFFFFF;
+    }
+    .hero-glow {
+      box-shadow: 0 0 70px rgba(212, 175, 55, 0.14), 0 0 50px rgba(153, 186, 221, 0.16);
+    }
+    .card-lift {
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card-lift:hover {
+      transform: translateY(-4px);
+      border-color: #99BADD;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.4);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-heritageIce selection:text-heritageNavy">
+
+  <!-- STICKY HEADER -->
+  <header class="sticky top-0 z-40 w-full bg-heritageNavy/95 backdrop-blur-md border-b border-heritageIce/25">
+    <div class="max-w-7xl mx-auto px-3 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
+      <a href="#top" class="flex items-center gap-2.5 sm:gap-3.5 group min-w-0">
+        <div class="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-full overflow-hidden bg-heritageNavy ring-2 ring-heritageGold/80 transition-transform duration-300 group-hover:scale-105">
+          <img
+            src="images/heritage-ha-medallion.png"
+            alt="Heritage Athletics HA clock-bezel medallion"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div class="min-w-0">
+          <span class="block font-display font-extrabold text-white text-sm sm:text-lg tracking-wider uppercase leading-none whitespace-nowrap">
+            Heritage Athletics
+          </span>
+          <span class="hidden sm:block text-heritageIce text-[10px] font-bold tracking-widest uppercase mt-1 whitespace-nowrap">
+            Athletic history, preserved.
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-xs font-bold tracking-wider uppercase text-white/85">
+        <a href="#why-managed" class="hover:text-heritageIce transition">HOF-in-a-Box</a>
+        <a href="#demo" class="hover:text-heritageIce transition">Live Proof</a>
+        <a href="#platform" class="hover:text-heritageIce transition">Platform Suite</a>
+        <a href="#pricing" class="hover:text-heritageIce transition">Pricing</a>
+        <a href="#procurement" class="hover:text-heritageIce transition">Procurement</a>
+      </nav>
+
+      <div class="flex items-center shrink-0">
+        <a href="#request-preview" class="bg-heritageIce hover:bg-white text-heritageNavy font-extrabold text-[11px] sm:text-xs tracking-wider uppercase px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full transition shadow-md whitespace-nowrap">
+          <span class="sm:hidden">Free Preview</span>
+          <span class="hidden sm:inline">Request Free School Preview</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
   <!-- HERO SECTION -->
   <section id="top" class="relative overflow-hidden border-b border-heritageIce/20 py-9 sm:py-16 lg:py-22 bg-gradient-to-br from-heritageNavy via-heritageSlate to-heritageNavy">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
@@ -11,7 +98,7 @@
         </div>
 
         <h1 class="font-display font-extrabold text-[28px] sm:text-5xl xl:text-6xl text-white leading-[1.12] uppercase tracking-wide">
-          Preserving Our History. <span class="text-heritageIce">Honoring Those Who Made It.</span>
+          Preserving our history, <span class="text-heritageIce">honoring those who made it.</span>
         </h1>
 
         <p class="text-sm sm:text-lg text-white/85 max-w-2xl mx-auto lg:mx-0 leading-snug sm:leading-relaxed">
@@ -59,7 +146,7 @@
               Heritage Athletics
             </h2>
             <p class="text-[11px] sm:text-sm font-bold tracking-[0.22em] uppercase text-heritageGold">
-              Athletic History, Preserved
+              Athletic history, preserved.
             </p>
           </div>
         </div>
@@ -67,3 +154,466 @@
 
     </div>
   </section>
+
+  <!-- THE COMPLETE HOF-IN-A-BOX ADVANTAGE -->
+  <section id="why-managed" class="py-20 max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
+    <div class="text-center max-w-3xl mx-auto space-y-3">
+      <span class="text-xs font-bold tracking-widest uppercase text-heritageIce">More Than Just a Website</span>
+      <h2 class="font-display font-bold text-2xl sm:text-4xl text-white uppercase tracking-wide">
+        Everything Your Committee Needs From Day One
+      </h2>
+      <p class="text-sm sm:text-base text-white/80">
+        Whether starting fresh or migrating decades of past inductees from trophy case plaques and banquet binders, Heritage Athletics handles the heavy lifting.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="card-lift bg-heritageSlate border border-heritageIce/30 rounded-2xl p-6 space-y-3">
+        <div class="w-10 h-10 rounded-xl bg-heritageNavy border border-heritageIce/40 flex items-center justify-center text-heritageGold font-display font-extrabold">
+          01
+        </div>
+        <h3 class="font-display font-bold text-lg text-white uppercase">Archive Conversion</h3>
+        <p class="text-sm text-white/80 leading-relaxed">
+          Already have years of past inductees? Send us your old webpages, PDFs, spreadsheets, or plaque photos. We digitize, standardize, and organize every class year.
+        </p>
+      </div>
+
+      <div class="card-lift bg-heritageSlate border border-heritageIce/30 rounded-2xl p-6 space-y-3">
+        <div class="w-10 h-10 rounded-xl bg-heritageNavy border border-heritageIce/40 flex items-center justify-center text-heritageGold font-display font-extrabold">
+          02
+        </div>
+        <h3 class="font-display font-bold text-lg text-white uppercase">By-Laws &amp; Portal</h3>
+        <p class="text-sm text-white/80 leading-relaxed">
+          Need governance rules? We provide a proven By-Laws template and an online Nomination Portal that captures candidate stats and honors cleanly.
+        </p>
+      </div>
+
+      <div class="card-lift bg-heritageSlate border border-heritageIce/30 rounded-2xl p-6 space-y-3">
+        <div class="w-10 h-10 rounded-xl bg-heritageNavy border border-heritageIce/40 flex items-center justify-center text-heritageGold font-display font-extrabold">
+          03
+        </div>
+        <h3 class="font-display font-bold text-lg text-white uppercase">Committee Book</h3>
+        <p class="text-sm text-white/80 leading-relaxed">
+          Each spring when nominations close, we compile all submissions into a formatted <strong>Committee Selection Book</strong> (PDF packet with scoring rubrics) ready for voting night.
+        </p>
+      </div>
+
+      <div class="card-lift bg-heritageSlate border border-heritageIce/30 rounded-2xl p-6 space-y-3">
+        <div class="w-10 h-10 rounded-xl bg-heritageNavy border border-heritageIce/40 flex items-center justify-center text-heritageGold font-display font-extrabold">
+          04
+        </div>
+        <h3 class="font-display font-bold text-lg text-white uppercase">Managed Updates</h3>
+        <p class="text-sm text-white/80 leading-relaxed">
+          Once your committee votes, we build and publish the new inductees' digital plaques, photos, and shareable links before Homecoming with zero coding required.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STREAMLINED PROOF OF CONCEPT BANNER -->
+  <section id="demo" class="py-16 bg-heritageSlate border-y border-heritageIce/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7 space-y-4">
+        <span class="text-xs font-bold tracking-widest uppercase text-heritageGold">Built by a 20-Year Coach &amp; History Educator</span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white uppercase tracking-wide">
+          Proven in Action at La Plata High School
+        </h2>
+        <p class="text-sm sm:text-base text-white/85 leading-relaxed">
+          Heritage Athletics was born out of building the La Plata High School Athletic Hall of Fame, organizing Historic and Modern eras, searchable digital plaques, By-Laws, and online nominations without spending $10,000+ on lobby hardware.
+        </p>
+        <div class="pt-1 flex flex-wrap gap-3">
+          <a href="https://kbarry18.github.io/laplatahof/" target="_blank" rel="noopener noreferrer" class="bg-heritageIce hover:bg-white text-heritageNavy font-extrabold text-xs uppercase tracking-wider px-6 py-3.5 rounded-full transition shadow-md">
+            Explore La Plata Live Site
+          </a>
+          <a href="#request-preview" class="border border-heritageIce text-white hover:bg-heritageIce/15 font-bold text-xs uppercase tracking-wider px-6 py-3.5 rounded-full transition">
+            Request Your School's Colors
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 bg-heritageNavy border border-heritageIce/40 rounded-3xl p-6 space-y-4">
+        <h3 class="font-display font-bold text-base text-heritageGold uppercase tracking-wider border-b border-heritageIce/20 pb-3">
+          3-Step Annual Launch Rhythm
+        </h3>
+        <ul class="space-y-3 text-xs text-white/85">
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-heritageIce text-heritageNavy font-extrabold text-[11px] flex items-center justify-center shrink-0 mt-0.5">1</span>
+            <span><strong>Weeks 1-2 Launch:</strong> Custom branded site, By-Laws, Nomination Portal, and lobby QR plaque go live.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-heritageIce text-heritageNavy font-extrabold text-[11px] flex items-center justify-center shrink-0 mt-0.5">2</span>
+            <span><strong>Weeks 3-5 Archive Migration:</strong> Optional digitization of decades of existing rosters and plaques.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-heritageGold text-heritageNavy font-extrabold text-[11px] flex items-center justify-center shrink-0 mt-0.5">3</span>
+            <span><strong>Annual Spring Cycle:</strong> We compile your Committee Selection Book and publish new inductees before Homecoming.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPANDABLE PLATFORM SUITE -->
+  <section id="platform" class="py-20 max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
+    <div class="text-center max-w-3xl mx-auto space-y-3">
+      <span class="text-xs font-bold tracking-widest uppercase text-heritageIce">One Unified Ecosystem</span>
+      <h2 class="font-display font-bold text-2xl sm:text-4xl text-white uppercase tracking-wide">
+        Start With Your Hall of Fame. Expand Anytime.
+      </h2>
+      <p class="text-sm sm:text-base text-white/80">
+        Heritage Athletics is designed as a modular athletic history platform, giving your school room to grow without switching vendors.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-heritageSlate border-2 border-heritageIce rounded-2xl p-6 space-y-4 relative">
+        <span class="inline-block px-3 py-1 rounded-full bg-heritageIce text-heritageNavy text-[10px] font-extrabold uppercase tracking-wider">
+          Flagship • Available Now
+        </span>
+        <h3 class="font-display font-bold text-xl text-white uppercase">Heritage Athletics Hall of Fame</h3>
+        <p class="text-sm text-white/80 leading-relaxed">
+          Interactive digital plaques for student-athletes, coaches, championship teams, and contributors, complete with By-Laws, Nomination Portal, legacy conversions, and annual Committee Book.
+        </p>
+      </div>
+
+      <div class="bg-heritageSlate/60 border border-heritageIce/25 rounded-2xl p-6 space-y-4">
+        <span class="inline-block px-3 py-1 rounded-full bg-heritageNavy border border-heritageIce/40 text-heritageIce text-[10px] font-bold uppercase tracking-wider">
+          Upcoming Module
+        </span>
+        <h3 class="font-display font-bold text-xl text-white uppercase">Heritage Record Boards</h3>
+        <p class="text-sm text-white/75 leading-relaxed">
+          Replace cramped gym wall boards with searchable all-time school records across Track &amp; Field, Swimming, Weightlifting, and team sports.
+        </p>
+      </div>
+
+      <div class="bg-heritageSlate/60 border border-heritageIce/25 rounded-2xl p-6 space-y-4">
+        <span class="inline-block px-3 py-1 rounded-full bg-heritageNavy border border-heritageIce/40 text-heritageIce text-[10px] font-bold uppercase tracking-wider">
+          Upcoming Module
+        </span>
+        <h3 class="font-display font-bold text-xl text-white uppercase">Heritage Championship Archives</h3>
+        <p class="text-sm text-white/75 leading-relaxed">
+          Preserve every State, Regional, and Conference title banner with team photos, season records, and full rosters in one permanent home.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSPARENT PRICING -->
+  <section id="pricing" class="py-20 bg-heritageSlate border-y border-heritageIce/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
+      <div class="text-center max-w-2xl mx-auto space-y-3">
+        <span class="text-xs font-bold tracking-widest uppercase text-heritageIce">Simple, Predictable Budgeting</span>
+        <h2 class="font-display font-bold text-2xl sm:text-4xl text-white uppercase tracking-wide">
+          Transparent School &amp; Booster Pricing
+        </h2>
+        <p class="text-sm text-white/80">
+          Select the launch tier that matches your school's current archive size, paired with an annual hosting and care plan.
+        </p>
+      </div>
+
+      <!-- 4 Launch Tiers -->
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 items-stretch">
+        <!-- Tier 1: Digital Showcase -->
+        <div class="bg-heritageNavy border border-heritageIce/40 rounded-3xl p-6 flex flex-col justify-between space-y-6">
+          <div class="space-y-3">
+            <span class="text-[11px] font-extrabold uppercase tracking-widest text-heritageIce">Site-Only • 2 Weeks</span>
+            <h3 class="font-display font-bold text-lg text-white uppercase">Digital Showcase</h3>
+            <div class="flex items-baseline gap-1.5">
+              <span class="font-display font-extrabold text-3xl text-white">$695</span>
+              <span class="text-[11px] font-semibold text-heritageIce uppercase">One-Time</span>
+            </div>
+            <p class="text-xs text-white/75 leading-relaxed">Clean online trophy case for up to 25 inductees without portal or committee packet management.</p>
+            <ul class="space-y-2 text-xs text-white/90 pt-3 border-t border-heritageIce/20">
+              <li class="flex items-start gap-2"><span class="text-heritageIce font-bold">✓</span> Custom school colors &amp; crest</li>
+              <li class="flex items-start gap-2"><span class="text-heritageIce font-bold">✓</span> Up to 25 initial inductees</li>
+              <li class="flex items-start gap-2"><span class="text-heritageIce font-bold">✓</span> Shareable direct plaque URLs</li>
+              <li class="flex items-start gap-2"><span class="text-heritageIce font-bold">✓</span> Print-ready QR lobby plaque</li>
+            </ul>
+          </div>
+          <a href="#request-preview" class="block text-center border border-heritageIce hover:bg-heritageIce hover:text-heritageNavy text-white font-extrabold text-xs uppercase tracking-wider py-3 rounded-full transition">
+            Request Preview
+          </a>
+        </div>
+
+        <!-- Tier 2: Standard Launch -->
+        <div class="bg-heritageNavy border border-heritageIce/40 rounded-3xl p-6 flex flex-col justify-between space-y-6">
+          <div class="space-y-3">
+            <span class="text-[11px] font-extrabold uppercase tracking-widest text-heritageIce">Active HOF • 2 Weeks</span>
+            <h3 class="font-display font-bold text-lg text-white uppercase">Standard Launch</h3>
+            <div class="flex items-baseline gap-1.5">
+              <span class="font-display font-extrabold text-3xl text-white">$950</span>
+              <span class="text-[11px] font-semibold text-heritageIce uppercase">One-Time</span>
+            </div>
+            <p class="text-xs text-white/75 leading-relaxed">For schools with existing by-laws launching up to 25 inductees plus online nominations.</p>
+            <ul class="space-y-2 text-xs text-white/90 pt-3 border-t border-heritageIce/20">
+              <li class="flex items-start gap-2"><span class="text-heritageIce font-bold">✓</span> Everything in Digital Showcase</li>
+              <li class="flex items-start gap-2"><span class="text-heritageIce font-bold">✓</span> Existing By-Laws modal display</li>
+              <li class="flex items-start gap-2"><span class="text-heritageIce font-bold">✓</span> Integrated Nomination Portal</li>
+              <li class="flex items-start gap-2"><span class="text-heritageIce font-bold">✓</span> Executive Committee directory</li>
+            </ul>
+          </div>
+          <a href="#request-preview" class="block text-center border border-heritageIce hover:bg-heritageIce hover:text-heritageNavy text-white font-extrabold text-xs uppercase tracking-wider py-3 rounded-full transition">
+            Request Preview
+          </a>
+        </div>
+
+        <!-- Tier 3: HOF-in-a-Box (Featured) -->
+        <div class="bg-heritageNavy border-2 border-heritageGold rounded-3xl p-6 flex flex-col justify-between space-y-6 shadow-2xl">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-extrabold uppercase tracking-widest text-heritageGold">New HOF • 2-3 Weeks</span>
+              <span class="px-2 py-0.5 rounded-full bg-heritageGold text-heritageNavy text-[9px] font-extrabold uppercase">Popular</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white uppercase">HOF-in-a-Box Launch</h3>
+            <div class="flex items-baseline gap-1.5">
+              <span class="font-display font-extrabold text-3xl text-white">$1,350</span>
+              <span class="text-[11px] font-semibold text-heritageGold uppercase">One-Time</span>
+            </div>
+            <p class="text-xs text-white/75 leading-relaxed">Complete governance &amp; launch suite for brand-new or reviving HOFs.</p>
+            <ul class="space-y-2 text-xs text-white/90 pt-3 border-t border-heritageIce/20">
+              <li class="flex items-start gap-2"><span class="text-heritageGold font-bold">✓</span> <strong>Everything in Standard</strong> (up to 25 inductees)</li>
+              <li class="flex items-start gap-2"><span class="text-heritageGold font-bold">✓</span> <strong>Custom By-Laws Document</strong></li>
+              <li class="flex items-start gap-2"><span class="text-heritageGold font-bold">✓</span> <strong>Nomination Form &amp; Scoring Rubric</strong></li>
+              <li class="flex items-start gap-2"><span class="text-heritageGold font-bold">✓</span> <strong>Inaugural Committee Selection Book</strong></li>
+            </ul>
+          </div>
+          <a href="#request-preview" class="block text-center bg-heritageGold hover:bg-white text-heritageNavy font-extrabold text-xs uppercase tracking-wider py-3 rounded-full transition shadow-md">
+            Get HOF-in-a-Box
+          </a>
+        </div>
+
+        <!-- Tier 4: Legacy Conversion Launch -->
+        <div class="bg-heritageNavy border border-heritageIce/60 rounded-3xl p-6 flex flex-col justify-between space-y-6">
+          <div class="space-y-3">
+            <span class="text-[11px] font-extrabold uppercase tracking-widest text-heritageIce">Decades of History • 3-5 Weeks</span>
+            <h3 class="font-display font-bold text-lg text-white uppercase">Legacy Conversion</h3>
+            <div class="flex items-baseline gap-1.5">
+              <span class="font-display font-extrabold text-3xl text-white">$1,850+</span>
+              <span class="text-[11px] font-semibold text-heritageIce uppercase">One-Time</span>
+            </div>
+            <p class="text-xs text-white/75 leading-relaxed">Full migration for established HOFs with years of existing inductees.</p>
+            <ul class="space-y-2 text-xs text-white/90 pt-3 border-t border-heritageIce/20">
+              <li class="flex items-start gap-2"><span class="text-heritageIce font-bold">✓</span> <strong>Up to 100 historical inductees</strong> (+$250 per add'l 50)</li>
+              <li class="flex items-start gap-2"><span class="text-heritageIce font-bold">✓</span> Digitizing old sites, PDFs, binders &amp; plaques</li>
+              <li class="flex items-start gap-2"><span class="text-heritageIce font-bold">✓</span> Multi-decade class year organization</li>
+              <li class="flex items-start gap-2"><span class="text-heritageIce font-bold">✓</span> Phased 2-week live launch + full rollout</li>
+            </ul>
+          </div>
+          <a href="#request-preview" class="block text-center border border-heritageIce hover:bg-heritageIce hover:text-heritageNavy text-white font-extrabold text-xs uppercase tracking-wider py-3 rounded-full transition">
+            Scope Archive Quote
+          </a>
+        </div>
+      </div>
+
+      <!-- Annual Managed Care Options -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+        <div class="bg-heritageNavy border border-heritageIce/40 rounded-3xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div class="space-y-2">
+            <span class="text-[11px] font-extrabold uppercase tracking-widest text-heritageIce">Annual Plan A</span>
+            <h3 class="font-display font-bold text-lg text-white uppercase">Site Hosting &amp; Class Update</h3>
+            <p class="text-xs text-white/80 leading-relaxed">Cloud hosting, SSL, unlimited minor edits, and adding up to 15 new inductees each year.</p>
+          </div>
+          <div class="shrink-0 text-left sm:text-right">
+            <span class="font-display font-extrabold text-3xl text-white">$395</span>
+            <span class="block text-[11px] font-semibold text-heritageIce uppercase">/ Year</span>
+          </div>
+        </div>
+
+        <div class="bg-heritageNavy border border-heritageGold/70 rounded-3xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div class="space-y-2">
+            <span class="text-[11px] font-extrabold uppercase tracking-widest text-heritageGold">Annual Plan B • Full Service</span>
+            <h3 class="font-display font-bold text-lg text-white uppercase">Full Managed Care &amp; Committee Book</h3>
+            <p class="text-xs text-white/80 leading-relaxed">Everything in Plan A, plus compiling your annual <strong>Committee Selection Book</strong> PDF packet from incoming nominations each spring.</p>
+          </div>
+          <div class="shrink-0 text-left sm:text-right">
+            <span class="font-display font-extrabold text-3xl text-heritageGold">$595</span>
+            <span class="block text-[11px] font-semibold text-heritageIce uppercase">/ Year</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Booster Tip & Founding Partner Note -->
+      <div class="bg-heritageNavy/90 border border-heritageIce/30 rounded-2xl p-5 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-xs text-white/85">
+        <div>
+          <strong class="text-heritageGold uppercase tracking-wider">Booster Club &amp; Founding Partner Note:</strong> 501(c)(3) Booster Clubs frequently sponsor the launch as an alumni legacy gift. Ask about our <strong>Founding Partner Grant</strong> ($400-$500 off one-time setup) for early partner schools.
+        </div>
+        <a href="#request-preview" class="shrink-0 text-heritageIce hover:text-white font-bold uppercase tracking-wider underline">
+          Inquire About Availability
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DELIVERABLES & PROCUREMENT ACCORDION -->
+  <section id="procurement" class="py-16 max-w-4xl mx-auto px-4 sm:px-8 space-y-6">
+    <div class="text-center space-y-2">
+      <span class="text-xs font-bold tracking-widest uppercase text-heritageIce">Finance &amp; Governance</span>
+      <h2 class="font-display font-bold text-2xl sm:text-3xl text-white uppercase tracking-wide">
+        Deliverables &amp; Procurement FAQ
+      </h2>
+      <p class="text-sm text-white/80">
+        Quick answers for Athletic Directors, principals, and booster treasurers.
+      </p>
+    </div>
+
+    <div class="space-y-3">
+      <details class="group bg-heritageSlate border border-heritageIce/35 rounded-2xl p-5" open>
+        <summary class="font-display font-bold text-sm sm:text-base text-white uppercase tracking-wide cursor-pointer list-none flex items-center justify-between gap-4">
+          <span>W-9, EIN &amp; Vendor Onboarding</span>
+          <span class="text-heritageGold text-lg leading-none group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <p class="text-xs sm:text-sm text-white/85 leading-relaxed mt-3 pt-3 border-t border-heritageIce/20">
+          Heritage Athletics operates as a multi-member LLC (Texas formation with Maryland foreign registration) with an IRS EIN. We provide a W-9, itemized quote, and invoice formatted for district accounts payable or 501(c)(3) booster treasurers.
+        </p>
+      </details>
+
+      <details class="group bg-heritageSlate border border-heritageIce/35 rounded-2xl p-5">
+        <summary class="font-display font-bold text-sm sm:text-base text-white uppercase tracking-wide cursor-pointer list-none flex items-center justify-between gap-4">
+          <span>50/50 Split Billing &amp; Annual Renewals</span>
+          <span class="text-heritageGold text-lg leading-none group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <p class="text-xs sm:text-sm text-white/85 leading-relaxed mt-3 pt-3 border-t border-heritageIce/20">
+          One-time launches are billed 50% at kickoff and 50% at Phase 1 go-live, and we can split invoices between an athletic department and a booster club. Annual care ($395/yr hosting and class updates, or $595/yr with the Committee Selection Book) is invoiced once a year ahead of your cycle.
+        </p>
+      </details>
+
+      <details class="group bg-heritageSlate border border-heritageIce/35 rounded-2xl p-5">
+        <summary class="font-display font-bold text-sm sm:text-base text-white uppercase tracking-wide cursor-pointer list-none flex items-center justify-between gap-4">
+          <span>IP Ownership &amp; Data Export Rights</span>
+          <span class="text-heritageGold text-lg leading-none group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <p class="text-xs sm:text-sm text-white/85 leading-relaxed mt-3 pt-3 border-t border-heritageIce/20">
+          Your school retains full ownership of its crest, photos, bylaws, and inductee records; Heritage Athletics retains ownership of the underlying platform templates and code. Upon cancellation, we provide a clean export of your inductee records and media files.
+        </p>
+      </details>
+
+      <details class="group bg-heritageSlate border border-heritageIce/35 rounded-2xl p-5">
+        <summary class="font-display font-bold text-sm sm:text-base text-white uppercase tracking-wide cursor-pointer list-none flex items-center justify-between gap-4">
+          <span>Nomination File Uploads &amp; Committee Packets</span>
+          <span class="text-heritageGold text-lg leading-none group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <p class="text-xs sm:text-sm text-white/85 leading-relaxed mt-3 pt-3 border-t border-heritageIce/20">
+          Because static web pages cannot securely host heavy multi-file uploads on their own, we wire your site directly to your committee's Google Form or Jotform (including multi-file clipping uploads) and can compile incoming entries into your annual voting packet under Full Managed Care.
+        </p>
+      </details>
+    </div>
+  </section>
+
+  <!-- LEAD CAPTURE: REQUEST A FREE SPEC PREVIEW -->
+  <section id="request-preview" class="py-20 max-w-4xl mx-auto px-4 sm:px-8">
+    <div class="bg-heritageSlate border-2 border-heritageIce rounded-3xl p-6 sm:p-10 shadow-2xl space-y-6">
+      <div class="text-center space-y-2">
+        <span class="text-xs font-extrabold tracking-widest uppercase text-heritageGold">Zero-Obligation Demo</span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white uppercase">
+          See Your School in Heritage Athletics
+        </h2>
+        <p class="text-sm text-white/80 max-w-xl mx-auto">
+          Tell us your school name and colors. Within 48 hours, we will send back a private, color-matched preview link built specifically for your athletic department or booster board.
+        </p>
+      </div>
+
+      <form id="previewForm" onsubmit="handlePreviewRequest(event)" class="space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-heritageIce mb-1">Your Name &amp; Role</label>
+            <input id="leadName" required type="text" placeholder="e.g., Coach Smith, Athletic Director" class="w-full bg-heritageNavy border border-heritageIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-heritageIce" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-heritageIce mb-1">Work or Booster Email</label>
+            <input id="leadEmail" required type="email" placeholder="you@school.org" class="w-full bg-heritageNavy border border-heritageIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-heritageIce" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-heritageIce mb-1">High School Name</label>
+            <input id="leadSchool" required type="text" placeholder="e.g., Grosse Pointe South" class="w-full bg-heritageNavy border border-heritageIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-heritageIce" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-heritageIce mb-1">Mascot</label>
+            <input id="leadMascot" required type="text" placeholder="e.g., Blue Devils" class="w-full bg-heritageNavy border border-heritageIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-heritageIce" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-heritageIce mb-1">School Colors</label>
+            <input id="leadColors" required type="text" placeholder="e.g., Royal Blue & Gold" class="w-full bg-heritageNavy border border-heritageIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-heritageIce" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-heritageIce mb-1">Where Is Your Hall of Fame Today?</label>
+          <select id="leadStatus" class="w-full bg-heritageNavy border border-heritageIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-heritageIce">
+            <option>Starting a brand-new Hall of Fame (HOF-in-a-Box)</option>
+            <option>Have decades of past inductees to convert &amp; digitize (Legacy Conversion)</option>
+            <option>Reviving a dormant Hall of Fame</option>
+            <option>Have an active Hall of Fame with ~25 or fewer inductees (Standard or Showcase)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-heritageIce mb-1">Notes (Optional)</label>
+          <textarea id="leadNotes" rows="3" placeholder="Approximate number of past inductees, questions about By-Laws, Committee Books, or Booster Club funding..." class="w-full bg-heritageNavy border border-heritageIce/40 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-heritageIce"></textarea>
+        </div>
+
+        <button type="submit" class="w-full bg-heritageIce hover:bg-white text-heritageNavy font-extrabold text-xs sm:text-sm uppercase tracking-wider py-4 rounded-full transition shadow-lg cursor-pointer">
+          Send Me a Free Custom Preview
+        </button>
+
+        <div class="text-center text-xs text-white/70 pt-1">
+          Prefer to email directly?
+          <button type="button" onclick="copyContactEmail()" class="text-heritageIce hover:text-white font-semibold underline cursor-pointer">
+            <span id="copyEmailLabel">Copy hello@heritageathletics.com</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-heritageNavy border-t border-heritageIce/20 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/70">
+      <div class="flex items-center gap-2.5">
+        <img
+          src="images/heritage-ha-medallion.png"
+          alt="Heritage Athletics HA Medallion"
+          class="w-6 h-6 rounded-full object-cover ring-1 ring-heritageGold/70"
+        />
+        <span class="font-display font-bold text-white uppercase tracking-wider">Heritage Athletics</span>
+        <span>•</span>
+        <span>History preserved by Heritage Athletics</span>
+      </div>
+      <div>
+        © 2026 Heritage Athletics • Built in Maryland &amp; Texas for High Schools Nationwide
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function handlePreviewRequest(e) {
+      e.preventDefault();
+      const name = document.getElementById("leadName").value;
+      const email = document.getElementById("leadEmail").value;
+      const school = document.getElementById("leadSchool").value;
+      const mascot = document.getElementById("leadMascot").value;
+      const colors = document.getElementById("leadColors").value;
+      const status = document.getElementById("leadStatus").value;
+      const notes = document.getElementById("leadNotes").value;
+
+      const subject = encodeURIComponent(`Heritage Athletics Preview Request: ${school}`);
+      const body = encodeURIComponent(
+        `CONTACT: ${name} (${email})\nSCHOOL: ${school}\nMASCOT: ${mascot}\nCOLORS: ${colors}\nCURRENT STATUS: ${status}\n\nNOTES:\n${notes}`
+      );
+      window.location.href = `mailto:hello@heritageathletics.com?subject=${subject}&body=${body}`;
+    }
+
+    function copyContactEmail() {
+      navigator.clipboard.writeText("hello@heritageathletics.com").then(() => {
+        const label = document.getElementById("copyEmailLabel");
+        label.textContent = "Copied hello@heritageathletics.com!";
+        setTimeout(() => {
+          label.textContent = "Copy hello@heritageathletics.com";
+        }, 2500);
+      });
+    }
+  </script>
+</body>
+</html>
